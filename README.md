@@ -7,9 +7,9 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 - *Simple à écrire* : quelques caractères suffisent pour mettre en forme le texte.
 - *Lisible en texte brut* : le contenu reste compréhensible sans logiciel spécialisé.
 - *Polyvalent* : pratique pour
-- les notes,
-- les articles,
-- les rapports et
-- la documentation.
+  - les notes,
+  - les articles,
+  - les rapports et
+  - la documentation.
 - *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.
 Petit mémo Markdown [ici](https://www.markdownlang.com/fr/cheatsheet/)
